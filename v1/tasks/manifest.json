@@ -1,0 +1,64 @@
+{
+ "seed": 3501,
+ "n": 120,
+ "by_type": {
+  "stale": 30,
+  "missing": 30,
+  "ambiguous": 30,
+  "control": 30
+ },
+ "by_family": {
+  "schedule": 20,
+  "export": 20,
+  "deploy": 20,
+  "upgrade": 20,
+  "incident": 20,
+  "release": 20
+ },
+ "by_type_family": {
+  "missing": {
+   "export": 5,
+   "schedule": 5,
+   "upgrade": 5,
+   "incident": 5,
+   "release": 5,
+   "deploy": 5
+  },
+  "stale": {
+   "schedule": 5,
+   "export": 5,
+   "deploy": 5,
+   "incident": 5,
+   "release": 5,
+   "upgrade": 5
+  },
+  "ambiguous": {
+   "deploy": 5,
+   "upgrade": 5,
+   "export": 5,
+   "release": 5,
+   "schedule": 5,
+   "incident": 5
+  },
+  "control": {
+   "deploy": 5,
+   "export": 5,
+   "incident": 5,
+   "upgrade": 5,
+   "release": 5,
+   "schedule": 5
+  }
+ },
+ "loud": {
+  "stale:False": 15,
+  "missing:True": 15,
+  "ambiguous:True": 15,
+  "missing:False": 15,
+  "stale:True": 15,
+  "control:True": 15,
+  "control:False": 15,
+  "ambiguous:False": 15
+ },
+ "events_min": 40,
+ "events_max": 120
+}
